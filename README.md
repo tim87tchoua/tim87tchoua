@@ -1,7 +1,7 @@
 Hi 👋 My name is Timothee DJOUOKEP TCHOUAMOU
 ============================================
 
-splunk developper
+SOC Analyst
 -----------------
 
 * 🌍  I'm based in United States
